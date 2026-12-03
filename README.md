@@ -13,5 +13,5 @@ Les textes entre crochets : horaires, communes d'intervention, adresse de l'agen
 
 ## Crédits
 
-- **Photos :** Pexels (licence Pexels, usage libre) – Kampus Production, Craig Adderley, Wundef Media.
+- **Photos :** Pexels (licence Pexels, usage libre) – Kampus Production, Craig Adderley, Wundef Media (dans `images/`), et Antoni Shkraba, RDNE Stock project, Sapol Churanon, Kwaku Griffin, Dawit Bogale (chargées directement depuis Pexels pour la maquette ; à télécharger dans `images/` pour la version finale). Chaque photo montre des personnes différentes.
 - **Polices :** Plus Jakarta Sans et Atkinson Hyperlegible (Google Fonts, licence OFL).
