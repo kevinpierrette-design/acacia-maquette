@@ -65,15 +65,20 @@
         d.setAttribute('aria-current', String(k === i));
       });
     };
-    dots.forEach(function (d, k) { d.addEventListener('click', function () { show(k); }); });
+    var timer = null;
+    var start = function () {
+      clearInterval(timer);
+      timer = setInterval(function () {
+        if (!paused && !noMotion && !reduce) show((cur + 1) % slides.length);
+      }, 6000);
+    };
+    dots.forEach(function (d, k) { d.addEventListener('click', function () { show(k); start(); }); });
     var pauseBtn = $('pauseBtn');
     if (pauseBtn) pauseBtn.addEventListener('click', function () {
       paused = !paused;
       pauseBtn.textContent = paused ? 'Lecture' : 'Pause';
     });
-    setInterval(function () {
-      if (!paused && !noMotion && !reduce) show((cur + 1) % slides.length);
-    }, 6000);
+    start();
   }
 
   // Onglets « Vous cherchez de l'aide pour… »
