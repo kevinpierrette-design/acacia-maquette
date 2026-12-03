@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Recrutement – ACACIA (maquette)</title>
+<meta name="description" content="Auxiliaires de vie, aides-soignants, infirmiers : rejoignez ACACIA.">
+<link rel="icon" type="image/svg+xml" href="images/acacia_symbole.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&amp;family=Atkinson+Hyperlegible:wght@400;700&amp;display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div role="note" style="background: #A84B36; color: #FFFFFF; text-align: center; padding: 8px 16px; font: 700 14px/1.45 'Atkinson Hyperlegible', Arial, sans-serif">Maquette de travail : projet de site pour ACACIA, non officiel. Les textes entre crochets sont à compléter.</div>
+<div id="top" class="" style="--ink: #263D42; --line: transparent; font-size: 18px; font-family: 'Atkinson Hyperlegible', Arial, sans-serif; color: var(--ink); background: #F7F3ED; line-height: 1.55; overflow-x: clip">
+<a class="skip" href="#contenu">Aller au contenu</a>
+
+<!-- Barre d'infos -->
+<div style="background: #0B3A41; color: #FFFFFF; font-size: 0.85em">
+<div style="max-width: 1200px; margin: 0 auto; padding: 8px 24px; display: flex; flex-wrap: wrap; gap: 8px 24px; align-items: center; justify-content: space-between">
+<div style="display: flex; flex-wrap: wrap; gap: 4px 22px"><span>Appelez-nous : <a href="tel:0596606737" style="color: #FFFFFF; font-weight: 700">05 96 60 67 37</a></span><span class="hide-sm">[Horaires d'accueil]</span><a class="hide-sm" href="contact.html#coordonnees" style="color: #FFFFFF">Écrire sur WhatsApp</a></div>
+<button type="button" id="prefsBtn" aria-controls="prefs" aria-expanded="false" style="min-height: 38px; padding: 4px 16px; border-radius: 999px; border: 1.5px solid rgba(255,255,255,0.7); background: transparent; color: #FFFFFF; font: inherit; font-weight: 700; cursor: pointer; display: inline-flex; gap: 8px; align-items: center"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/></svg>Affichage</button>
+</div>
+</div>
+<div id="prefs" hidden class="fade" style="background: #FFFFFF; border-bottom: 1px solid #E4DDD1">
+<div style="max-width: 1200px; margin: 0 auto; padding: 16px 24px; display: flex; flex-wrap: wrap; gap: 14px 32px; align-items: center; font-size: 0.9em">
+<div role="group" aria-label="Taille du texte" style="display: flex; gap: 8px; align-items: center"><strong>Taille du texte</strong>
+<button type="button" data-size="0" aria-pressed="true" aria-label="Texte normal" style="min-width: 48px; min-height: 44px; border-radius: 12px; border: 2px solid #196974; background: #196974; color: #FFFFFF; font: inherit; font-weight: 700; cursor: pointer">A</button><button type="button" data-size="1" aria-pressed="false" aria-label="Texte agrandi" style="min-width: 48px; min-height: 44px; border-radius: 12px; border: 2px solid #196974; background: #FFFFFF; color: #0E4A52; font: inherit; font-weight: 700; cursor: pointer">A+</button><button type="button" data-size="2" aria-pressed="false" aria-label="Texte très agrandi" style="min-width: 48px; min-height: 44px; border-radius: 12px; border: 2px solid #196974; background: #FFFFFF; color: #0E4A52; font: inherit; font-weight: 700; cursor: pointer">A++</button>
+</div>
+<button type="button" id="hcBtn" aria-pressed="false" style="min-height: 44px; padding: 0 16px; border-radius: 12px; border: 2px solid #196974; background: #FFFFFF; color: #0E4A52; font: inherit; font-weight: 700; cursor: pointer">Contraste renforcé : <span id="hcLabel">désactivé</span></button>
+<button type="button" id="motionBtn" aria-pressed="false" style="min-height: 44px; padding: 0 16px; border-radius: 12px; border: 2px solid #196974; background: #FFFFFF; color: #0E4A52; font: inherit; font-weight: 700; cursor: pointer">Animations : <span id="motionLabel">activées</span></button>
+</div>
+</div>
+
+
+<!-- En-tête collant -->
+<header class="site-header" style="position: sticky; top: 0; z-index: 20; background: rgba(255,255,255,0.97); border-bottom: 1px solid #E9E2D6; box-shadow: 0 6px 24px rgba(14,74,82,0.07)">
+<div style="max-width: 1200px; margin: 0 auto; padding: 12px 24px; display: flex; flex-wrap: wrap; gap: 12px 28px; align-items: center; justify-content: space-between">
+<a href="index.html" aria-label="ACACIA, accueil"><img src="images/acacia_logo_horizontal.svg" alt="ACACIA, aide et soins à domicile" style="height: 52px; width: auto; display: block"></a>
+<button type="button" class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="site-nav" style="align-items: center; gap: 8px; min-height: 48px; padding: 0 18px; border-radius: 999px; border: 2px solid #196974; background: #FFFFFF; color: #0E4A52; font-family: 'Plus Jakarta Sans', Arial, sans-serif; font-weight: 700; font-size: 1em; cursor: pointer"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>Menu</button>
+<nav id="site-nav" class="site-nav" aria-label="Menu principal" style="display: flex; flex-wrap: wrap; gap: 6px 26px; font-family: 'Plus Jakarta Sans', Arial, sans-serif; font-weight: 700; font-size: 0.92em">
+<a href="services.html" style="text-decoration: none">Nos services</a>
+<a href="aides.html" style="text-decoration: none">Aides financières</a>
+<a href="equipe.html" style="text-decoration: none">Qui sommes-nous</a>
+<a href="conseils.html" style="text-decoration: none">Conseils</a>
+<a href="recrutement.html" aria-current="page" style="text-decoration: underline; text-decoration-color: #C05C45; text-decoration-thickness: 3px; text-underline-offset: 8px">Recrutement</a>
+</nav>
+<a class="btn hide-sm" href="contact.html" style="display: inline-flex; align-items: center; min-height: 50px; padding: 0 24px; border-radius: 999px; background: #C05C45; color: #FFFFFF; text-decoration: none; font-family: 'Plus Jakarta Sans', Arial, sans-serif; font-weight: 800; font-size: 1.05em">Être rappelé</a>
+</div>
+</header>
+
+<main id="contenu">
+<section style="position: relative; overflow: hidden; background: #0E4A52; color: #FFFFFF">
+<div aria-hidden="true" class="float" style="position: absolute; right: -140px; top: -160px; width: 460px; height: 460px; border-radius: 50%; border: 2px solid rgba(255,255,255,0.12)"></div>
+<div style="position: relative; max-width: 1200px; margin: 0 auto; padding: 44px 24px 20px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 440px), 1fr)); gap: 48px; align-items: center">
+<div class="fade" style="display: flex; flex-direction: column; gap: 20px">
+<nav aria-label="Fil d'Ariane" style="font-size: 0.88em; color: rgba(255,255,255,0.88)"><a href="index.html" style="color: #FFFFFF">Accueil</a> <span aria-hidden="true">›</span> <span aria-current="page">Recrutement</span></nav>
+<span style="align-self: flex-start; padding: 7px 16px; border-radius: 999px; background: rgba(255,255,255,0.14); color: #F7E4DD; font-weight: 700; font-size: 0.82em; letter-spacing: 0.05em; text-transform: uppercase">On recrute</span>
+<h1 style="font-weight: 800; font-size: clamp(2em, 4vw, 3.1em); line-height: 1.06; color: #FFFFFF; text-wrap: balance">Rejoignez une équipe qui prend soin</h1>
+<p style="margin: 0; font-size: 1.15em; max-width: 32em; color: rgba(255,255,255,0.9)">Auxiliaires de vie, aides-soignants, infirmiers : un métier humain et utile, près de chez vous.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px"><a class="btn" href="#offres" style="display: inline-flex; align-items: center; gap: 10px; min-height: 56px; padding: 0 26px; border-radius: 999px; text-decoration: none; font-family: 'Plus Jakarta Sans', Arial, sans-serif; font-weight: 700; background: #C05C45; color: #FFFFFF; font-weight: 800; font-size: 1.05em">Voir les offres <span aria-hidden="true">→</span></a><a class="btn" href="#candidature" style="display: inline-flex; align-items: center; gap: 10px; min-height: 56px; padding: 0 26px; border-radius: 999px; text-decoration: none; font-family: 'Plus Jakarta Sans', Arial, sans-serif; font-weight: 700; border: 2px solid rgba(255,255,255,0.75); color: #FFFFFF">Candidature spontanée</a></div>
+</div>
+<div style="position: relative; width: min(100%, 440px); height: clamp(320px, 30vw, 420px); margin: 0 auto"><div aria-hidden="true" style="position: absolute; top: -14px; right: -14px; bottom: 14px; left: 14px; border-radius: 220px 220px 36px 36px; border: 2px solid #F4B9A4"></div><div style="position: absolute; inset: 0; border-radius: 220px 220px 36px 36px; overflow: hidden; background: #F7F3ED"><img class="kb" src="images/p8_lit.jpg" alt="Une aide à domicile souriante auprès d'un monsieur âgé" style="width: 100%; height: 100%; object-fit: cover; object-position: 38% 30%; display: block"></div></div>
+</div>
+<svg aria-hidden="true" viewBox="0 0 1440 90" preserveAspectRatio="none" style="display: block; width: 100%; height: 60px"><path d="M0 90V46C240 86 470 92 720 62S1190 2 1440 34V90Z" fill="#F7F3ED"/></svg>
+</section>
+<section style="max-width: 1200px; margin: 0 auto; padding: 56px 24px; display: flex; flex-direction: column; gap: 24px">
+<div class="rv" style="display: flex; flex-direction: column; gap: 12px"><span style="align-self: flex-start; padding: 7px 16px; border-radius: 999px; background: #F7E4DD; color: #A84B36; font-weight: 700; font-size: 0.82em; letter-spacing: 0.05em; text-transform: uppercase">Pourquoi nous rejoindre</span><h2 style="font-weight: 800; font-size: clamp(1.8em, 3.1vw, 2.6em); line-height: 1.1">Travailler chez ACACIA</h2></div>
+<div class="rv" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr)); gap: 18px">
+<div class="lift" style="background: #FFFFFF; border: 2px solid var(--line); border-radius: 28px; padding: 24px; display: flex; flex-direction: column; gap: 8px"><h3 style="font-size: 1.15em">Une équipe soudée</h3><p style="margin: 0">Aides à domicile et soignants travaillent ensemble, autour des mêmes personnes.</p></div>
+<div class="lift" style="background: #FFFFFF; border: 2px solid var(--line); border-radius: 28px; padding: 24px; display: flex; flex-direction: column; gap: 8px"><h3 style="font-size: 1.15em">Près de chez vous</h3><p style="margin: 0">Des interventions en Martinique, sur votre secteur. [Secteurs à préciser]</p></div>
+<div class="lift" style="background: #FFFFFF; border: 2px solid var(--line); border-radius: 28px; padding: 24px; display: flex; flex-direction: column; gap: 8px"><h3 style="font-size: 1.15em">Un métier qui a du sens</h3><p style="margin: 0">Vous aidez des personnes à rester chez elles, dignement.</p></div>
+<div class="lift" style="background: #FFFFFF; border: 2px solid var(--line); border-radius: 28px; padding: 24px; display: flex; flex-direction: column; gap: 8px"><h3 style="font-size: 1.15em">[Avantages à préciser]</h3><p style="margin: 0">[Formation, horaires, véhicule, mutuelle… à compléter par ACACIA]</p></div>
+</div>
+</section>
+<section id="offres" style="background: #FFFFFF; border-radius: 48px">
+<div style="max-width: 1200px; margin: 0 auto; padding: 72px 24px; display: flex; flex-direction: column; gap: 24px">
+<div class="rv" style="display: flex; flex-direction: column; gap: 12px"><span style="align-self: flex-start; padding: 7px 16px; border-radius: 999px; background: #E3F1F0; color: #0E4A52; font-weight: 700; font-size: 0.82em; letter-spacing: 0.05em; text-transform: uppercase">Offres d'emploi</span><h2 style="font-weight: 800; font-size: clamp(1.8em, 3.1vw, 2.6em); line-height: 1.1">Nos postes ouverts</h2></div>
+<div class="rv" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 20px">
+<article class="lift" style="background: #FFFFFF; border: 2px solid var(--line); border-radius: 28px; padding: 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="font-size: 1.35em">Auxiliaire de vie (H/F)</h3><div style="display: flex; flex-wrap: wrap; gap: 8px"><span style="padding: 5px 12px; border-radius: 999px; background: #E3F1F0; color: #0E4A52; font-size: 0.85em; font-weight: 700">[CDI / CDD]</span><span style="padding: 5px 12px; border-radius: 999px; background: #E3F1F0; color: #0E4A52; font-size: 0.85em; font-weight: 700">[Temps plein / partiel]</span><span style="padding: 5px 12px; border-radius: 999px; background: #E3F1F0; color: #0E4A52; font-size: 0.85em; font-weight: 700">[Secteur]</span></div><p style="margin: 0">Vous aidez les personnes dans les gestes du quotidien : lever, toilette, repas, courses, compagnie.</p><p style="margin: 0"><strong style="color: #0E4A52">Profil :</strong> diplôme du secteur ou expérience appréciés, sens de l'écoute.</p><a class="btn" href="#candidature" data-poste="Auxiliaire de vie" style="display: inline-flex; align-items: center; gap: 10px; min-height: 56px; padding: 0 26px; border-radius: 999px; text-decoration: none; font-family: 'Plus Jakarta Sans', Arial, sans-serif; font-weight: 700; background: #196974; color: #FFFFFF; align-self: flex-start; margin-top: auto">Postuler <span aria-hidden="true">→</span></a></article>
+<article class="lift" style="background: #FFFFFF; border: 2px solid var(--line); border-radius: 28px; padding: 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="font-size: 1.35em">Aide-soignant(e) (H/F)</h3><div style="display: flex; flex-wrap: wrap; gap: 8px"><span style="padding: 5px 12px; border-radius: 999px; background: #E3F1F0; color: #0E4A52; font-size: 0.85em; font-weight: 700">[CDI / CDD]</span><span style="padding: 5px 12px; border-radius: 999px; background: #E3F1F0; color: #0E4A52; font-size: 0.85em; font-weight: 700">[Temps plein / partiel]</span><span style="padding: 5px 12px; border-radius: 999px; background: #E3F1F0; color: #0E4A52; font-size: 0.85em; font-weight: 700">[Secteur]</span></div><p style="margin: 0">Vous réalisez l'aide à la toilette et les soins de confort, en lien avec l'infirmier(ère) coordinateur(trice).</p><p style="margin: 0"><strong style="color: #0E4A52">Profil :</strong> diplôme d'État d'aide-soignant (DEAS).</p><a class="btn" href="#candidature" data-poste="Aide-soignant(e)" style="display: inline-flex; align-items: center; gap: 10px; min-height: 56px; padding: 0 26px; border-radius: 999px; text-decoration: none; font-family: 'Plus Jakarta Sans', Arial, sans-serif; font-weight: 700; background: #196974; color: #FFFFFF; align-self: flex-start; margin-top: auto">Postuler <span aria-hidden="true">→</span></a></article>
+<article class="lift" style="background: #FFFFFF; border: 2px solid var(--line); border-radius: 28px; padding: 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="font-size: 1.35em">Infirmier(ère) (H/F)</h3><div style="display: flex; flex-wrap: wrap; gap: 8px"><span style="padding: 5px 12px; border-radius: 999px; background: #E3F1F0; color: #0E4A52; font-size: 0.85em; font-weight: 700">[CDI / CDD]</span><span style="padding: 5px 12px; border-radius: 999px; background: #E3F1F0; color: #0E4A52; font-size: 0.85em; font-weight: 700">[Temps plein / partiel]</span><span style="padding: 5px 12px; border-radius: 999px; background: #E3F1F0; color: #0E4A52; font-size: 0.85em; font-weight: 700">[Secteur]</span></div><p style="margin: 0">Vous réalisez les soins infirmiers à domicile et participez à la coordination avec les médecins.</p><p style="margin: 0"><strong style="color: #0E4A52">Profil :</strong> diplôme d'État d'infirmier.</p><a class="btn" href="#candidature" data-poste="Infirmier(ère)" style="display: inline-flex; align-items: center; gap: 10px; min-height: 56px; padding: 0 26px; border-radius: 999px; text-decoration: none; font-family: 'Plus Jakarta Sans', Arial, sans-serif; font-weight: 700; background: #196974; color: #FFFFFF; align-self: flex-start; margin-top: auto">Postuler <span aria-hidden="true">→</span></a></article>
+</div>
+</div>
+</section>
+<section id="candidature" style="max-width: 980px; margin: 0 auto; padding: 72px 24px 24px">
+<form data-mock-form class="rv" aria-label="Candidature" style="background: #FFFFFF; border: 2px solid var(--line); border-radius: 28px; padding: 34px; display: flex; flex-direction: column; gap: 16px; box-shadow: 0 28px 64px rgba(14,74,82,0.12)">
+<span style="align-self: flex-start; padding: 7px 16px; border-radius: 999px; background: #E3F1F0; color: #0E4A52; font-weight: 700; font-size: 0.82em; letter-spacing: 0.05em; text-transform: uppercase">Candidature</span>
+<h2 style="font-weight: 800; font-size: clamp(1.8em, 3.1vw, 2.6em); line-height: 1.1">Envoyez votre candidature</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: 16px">
+<label style="display: flex; flex-direction: column; gap: 6px; font-weight: 700">Nom et prénom<input type="text" name="nom" required autocomplete="name" style="min-height: 54px; border: 1.5px solid #6F7F82; border-radius: 14px; padding: 0 16px; font: inherit; font-weight: 400; background: #F7F3ED"></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-weight: 700">Téléphone<input type="tel" name="tel" required autocomplete="tel" style="min-height: 54px; border: 1.5px solid #6F7F82; border-radius: 14px; padding: 0 16px; font: inherit; font-weight: 400; background: #F7F3ED"></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-weight: 700">E-mail<input type="email" name="email" autocomplete="email" style="min-height: 54px; border: 1.5px solid #6F7F82; border-radius: 14px; padding: 0 16px; font: inherit; font-weight: 400; background: #F7F3ED"></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-weight: 700">Poste<select id="poste" name="poste" style="min-height: 54px; border: 1.5px solid #6F7F82; border-radius: 14px; padding: 0 16px; font: inherit; font-weight: 400; background: #F7F3ED"><option>Auxiliaire de vie</option><option>Aide-soignant(e)</option><option>Infirmier(ère)</option><option selected>Candidature spontanée</option></select></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-weight: 700">Commune<input type="text" name="commune" style="min-height: 54px; border: 1.5px solid #6F7F82; border-radius: 14px; padding: 0 16px; font: inherit; font-weight: 400; background: #F7F3ED"></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-weight: 700">CV (PDF ou photo)<input type="file" name="cv" accept=".pdf,image/*" style="min-height: 54px; border: 1.5px solid #6F7F82; border-radius: 14px; padding: 0 16px; font: inherit; font-weight: 400; background: #F7F3ED; padding: 12px 16px"></label>
+</div>
+<label style="display: flex; flex-direction: column; gap: 6px; font-weight: 700">Message (facultatif)<textarea name="message" rows="4" style="min-height: 54px; border: 1.5px solid #6F7F82; border-radius: 14px; padding: 0 16px; font: inherit; font-weight: 400; background: #F7F3ED; padding: 12px 16px; resize: vertical"></textarea></label>
+<label style="display: flex; gap: 10px; align-items: flex-start; font-size: 0.85em"><input type="checkbox" required style="width: 22px; height: 22px; margin: 2px 0 0; flex: 0 0 22px; accent-color: #196974">J'accepte qu'ACACIA utilise ces informations pour étudier ma candidature.</label>
+<button class="btn" type="submit" style="min-height: 60px; border: 0; border-radius: 999px; background: #C05C45; color: #FFFFFF; font-family: 'Plus Jakarta Sans', Arial, sans-serif; font-weight: 800; font-size: 1.1em; cursor: pointer">Envoyer ma candidature</button>
+<p class="form-ok" hidden role="status" style="margin: 0; background: #E3F1F0; border-radius: 16px; padding: 14px 16px; color: #0E4A52; font-weight: 700">Merci, c'est bien noté ! Dans la version finale, votre demande arrivera chez ACACIA et un conseiller vous rappellera. <span style="font-weight: 400">(Maquette : rien n'est envoyé pour l'instant.)</span></p>
+</form>
+</section>
+<div style="height: 56px"></div>
+</main>
+
+<!-- Pied de page -->
+<footer style="position: relative; overflow: hidden; background: #0B3A41; color: #FFFFFF">
+<div aria-hidden="true" style="position: absolute; right: -120px; top: -120px; width: 360px; height: 360px; border-radius: 50%; border: 2px solid rgba(255,255,255,0.08)"></div>
+<div style="position: relative; max-width: 1200px; margin: 0 auto; padding: 56px 24px 28px; display: flex; flex-direction: column; gap: 34px">
+<div style="display: flex; flex-wrap: wrap; gap: 20px 40px; align-items: center; justify-content: space-between; padding-bottom: 36px; border-bottom: 1px solid rgba(255,255,255,0.18)"><h2 style="font-weight: 800; font-size: clamp(1.6em, 2.8vw, 2.3em); line-height: 1.15; color: #FFFFFF; max-width: 16em">Besoin d'aide à domicile ? On est là.</h2><a class="btn" href="tel:0596606737" style="display: inline-flex; align-items: center; gap: 12px; min-height: 64px; padding: 0 30px; border-radius: 999px; background: #C05C45; color: #FFFFFF; text-decoration: none; font-family: 'Plus Jakarta Sans', Arial, sans-serif; font-weight: 800; font-size: 1.25em">05 96 60 67 37</a></div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: 32px">
+<div style="display: flex; flex-direction: column; gap: 14px"><img src="images/acacia_logo_horizontal_negatif.svg" alt="ACACIA, aide et soins à domicile" style="width: 220px; height: auto"><span style="font-size: 0.92em; color: rgba(255,255,255,0.88)">Aide et soins à domicile en Martinique. À vos côtés, chaque jour.</span></div>
+<div style="display: flex; flex-direction: column; gap: 8px"><strong style="font-family: 'Plus Jakarta Sans', Arial, sans-serif; color: #F4B9A4">Services</strong><a href="services.html#aide-quotidien" style="color: #FFFFFF">Aide au quotidien</a><a href="services.html#soins" style="color: #FFFFFF">Soins à domicile</a><a href="aides.html" style="color: #FFFFFF">Aides financières</a><a href="conseils.html" style="color: #FFFFFF">Conseils</a></div>
+<div style="display: flex; flex-direction: column; gap: 8px"><strong style="font-family: 'Plus Jakarta Sans', Arial, sans-serif; color: #F4B9A4">Horaires</strong><span>Lundi – vendredi : [horaires]</span><span>Samedi : [horaires]</span><span>Dimanche : [horaires]</span></div>
+<div style="display: flex; flex-direction: column; gap: 8px"><strong style="font-family: 'Plus Jakarta Sans', Arial, sans-serif; color: #F4B9A4">Contact</strong><a href="tel:0596606737" style="color: #FFFFFF">05 96 60 67 37</a><span>[Adresse de l'agence]</span><a href="contact.html#coordonnees" style="color: #FFFFFF">Itinéraire · Avis Google</a><span>[Instagram · Facebook]</span></div>
+</div>
+<div style="border-top: 1px solid rgba(255,255,255,0.18); padding-top: 18px; display: flex; flex-wrap: wrap; gap: 8px 20px; font-size: 0.82em; align-items: center"><span>© ACACIA</span><a href="#top" style="color: #FFFFFF">Mentions légales</a><a href="#top" style="color: #FFFFFF">Confidentialité</a><a href="#top" style="color: #FFFFFF">Accessibilité</a><a href="#top" style="color: #FFFFFF; margin-left: auto; font-weight: 700">Haut de page ↑</a></div>
+</div>
+</footer>
+
+<!-- Boutons flottants -->
+<div style="position: fixed; right: 18px; bottom: 18px; z-index: 30; display: flex; flex-direction: column; align-items: flex-end; gap: 10px">
+<a class="btn fab-wa" href="contact.html#coordonnees" aria-label="Écrire sur WhatsApp" style="width: 58px; height: 58px; border-radius: 50%; background: #FFFFFF; border: 2px solid #196974; display: flex; align-items: center; justify-content: center; box-shadow: 0 10px 26px rgba(14,74,82,0.22)"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#196974" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9h8M8 12h5"/></svg></a>
+<a class="btn fab-call" href="tel:0596606737" style="min-height: 58px; padding: 0 24px; border-radius: 999px; background: #C05C45; color: #FFFFFF; display: flex; gap: 10px; align-items: center; text-decoration: none; font-family: 'Plus Jakarta Sans', Arial, sans-serif; font-weight: 800; font-size: 1.05em; box-shadow: 0 10px 26px rgba(192,92,69,0.35)"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h3l2 5-2 1.5a11 11 0 0 0 5.5 5.5L16 13l5 2v3a2 2 0 0 1-2 2A16 16 0 0 1 4 5a2 2 0 0 1 2-2z"/></svg>Appeler</a>
+</div>
+
+</div>
+<script src="app.js"></script>
+</body>
+</html>

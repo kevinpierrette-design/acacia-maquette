@@ -3,7 +3,8 @@
 Maquette de travail du futur site d'ACACIA, service d'aide et de soins à domicile en Martinique. **Ce n'est pas le site officiel.**
 
 - **Voir en ligne :** https://kevinpierrette-design.github.io/acacia-maquette/ (une fois GitHub Pages activé)
-- **Fichier principal :** `index.html`, une seule page, sans installation. Les images sont dans `images/`.
+- **Pages :** `index.html` (accueil), `services.html`, `aides.html` (avec « Vérifier mes droits »), `equipe.html` (qui sommes-nous), `conseils.html`, `recrutement.html` et `contact.html`. Les styles sont dans `style.css`, l'interactivité dans `app.js` et les images dans `images/`.
+- **Formulaires :** ils affichent une confirmation mais n'envoient rien pour l'instant (maquette).
 
 ## À compléter avant une vraie mise en ligne
 

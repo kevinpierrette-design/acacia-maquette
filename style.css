@@ -1,0 +1,25 @@
+body{margin:0}
+a{color:#0E4A52}a:hover{color:#196974}
+h1,h2,h3{font-family:'Plus Jakarta Sans',Arial,sans-serif;color:#0E4A52;margin:0;letter-spacing:-0.02em}
+.lift{transition:transform .3s ease,box-shadow .3s ease}
+.lift:hover{transform:translateY(-6px);box-shadow:0 22px 48px rgba(14,74,82,.18)}
+.ill{transition:transform .5s ease}.lift:hover .ill{transform:scale(1.06)}
+.btn{transition:transform .2s ease,filter .2s ease}.btn:hover{transform:translateY(-2px);filter:brightness(1.1)}
+@keyframes fadeUp{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+@keyframes marquee{to{transform:translateX(-50%)}}
+@keyframes pulse{0%{transform:scale(1);opacity:.7}100%{transform:scale(1.8);opacity:0}}
+@keyframes kb{from{transform:scale(1)}to{transform:scale(1.08)}}.kb{animation:kb 7s ease-out both}
+.fade{animation:fadeUp .7s ease both}
+.float{animation:floaty 6s ease-in-out infinite}.float2{animation:floaty 7s ease-in-out 1.5s infinite}
+.marq{animation:marquee 38s linear infinite}
+.pulse{animation:pulse 1.8s ease-out infinite}
+@supports (animation-timeline: view()){.rv{animation:fadeUp linear both;animation-timeline:view();animation-range:entry 0% entry 35%}}
+.nomo *{animation:none!important;transition:none!important}
+@media (prefers-reduced-motion: reduce){*{animation:none!important;transition:none!important}}
+:focus-visible{outline:3px solid #C05C45;outline-offset:3px}
+.menu-btn{display:none}
+@media (max-width:760px){.hide-sm{display:none!important}.menu-btn{display:inline-flex}.site-nav{display:none!important}.site-header.open .site-nav{display:flex!important;flex-direction:column;width:100%;gap:2px!important}.site-header.open .site-nav a{padding:12px 0;font-size:1.1em}.fab-wa{width:50px!important;height:50px!important}.fab-call{min-height:50px!important;padding:0 18px!important}.chip-l{left:6px!important}.chip-r{right:6px!important}}
+.skip{position:absolute;left:-9999px}.skip:focus{left:16px;top:8px;z-index:50;background:#FFFFFF;padding:10px 16px;border-radius:10px}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
