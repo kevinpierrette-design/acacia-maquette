@@ -176,3 +176,8 @@
     });
   });
 })();
+
+// Mini-série : une seule vidéo à la fois
+document.addEventListener('play', e => {
+  document.querySelectorAll('video').forEach(v => { if (v !== e.target) v.pause(); });
+}, true);

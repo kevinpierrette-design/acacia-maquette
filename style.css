@@ -302,6 +302,17 @@ fieldset.q legend{font:700 1.02rem var(--ft);color:var(--pd);margin-bottom:10px;
 /* Vidéo verticale de la mini-série */
 .reel{justify-self:center;width:min(100%,340px);aspect-ratio:9/16;border-radius:22px;overflow:hidden;background:var(--pdd);border:6px solid #fff;box-shadow:0 30px 60px rgba(14,74,82,.22)}
 .reel video{display:block;width:100%;height:100%;object-fit:cover;background:var(--pdd)}
+.eps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px;align-items:start}
+.ep{display:flex;flex-direction:column;gap:20px;width:100%;max-width:340px;justify-self:center}
+.ep .reel{width:100%}
+.ep-txt{display:flex;flex-direction:column;gap:8px}
+.ep-txt h3{font-size:1.22rem}
+.ep-txt p{color:var(--muted)}
+@media (max-width:900px){
+  .eps{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:min(76%,300px);overflow-x:auto;scroll-snap-type:x mandatory;gap:18px;margin:0 -24px;padding:4px 24px 34px;scroll-padding:0 24px}
+  .ep{scroll-snap-align:start;max-width:none}
+  .eps .reel{box-shadow:0 14px 28px rgba(14,74,82,.18)}
+}
 
 /* Offres d'emploi */
 .job{border:1px solid var(--line);border-top:4px solid var(--p);border-radius:var(--r);padding:30px;background:#fff;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:12px}
