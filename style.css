@@ -299,6 +299,10 @@ fieldset.q legend{font:700 1.02rem var(--ft);color:var(--pd);margin-bottom:10px;
 .play svg{position:relative}
 @keyframes pulse{0%{transform:scale(1);opacity:.6}100%{transform:scale(1.7);opacity:0}}
 
+/* Vidéo verticale de la mini-série */
+.reel{justify-self:center;width:min(100%,340px);aspect-ratio:9/16;border-radius:22px;overflow:hidden;background:var(--pdd);border:6px solid #fff;box-shadow:0 30px 60px rgba(14,74,82,.22)}
+.reel video{display:block;width:100%;height:100%;object-fit:cover;background:var(--pdd)}
+
 /* Offres d'emploi */
 .job{border:1px solid var(--line);border-top:4px solid var(--p);border-radius:var(--r);padding:30px;background:#fff;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:12px}
 .job h3{font-size:1.2rem}
